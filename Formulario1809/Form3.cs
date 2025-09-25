@@ -134,7 +134,7 @@ namespace Formulario1809
                                 MessageBox.Show("Conta criada com sucesso");
                                 Form2 frm2 = new Form2();
                                 frm2.Show();
-                                this.Close();
+                                this.Hide();
                             }
                         }
 
